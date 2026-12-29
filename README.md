@@ -41,4 +41,4 @@ You can fine-tune the parameters inside the script to match your setup:
 * `minNeighbors` / `scaleFactor`: Tweak these in `detectMultiScale` to change face detection sensitivity and reduce false positives.
 
 ##  License
-This project is open-source.
+This project is open-source. Anyone can use it.
