@@ -26,10 +26,10 @@ pip install opencv-python
 ```
 
 ##  Usage
-1. Clone this repository or copy the script to your local machine.
+1. Copy the script to your Python Interpreter.
 2. Run the script:
    ```bash
-   python main.py
+   python Code.py
    ```
 3. A window will open showing your webcam feed.
 4. Press **`q`** on your keyboard to exit the application.
